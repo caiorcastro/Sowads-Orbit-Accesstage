@@ -82,3 +82,8 @@ O protótipo `mcp_simulator/` é exclusivamente local, vinculado a `127.0.0.1`, 
 Seu banco está em `output/mcp-simulator/`, fora de `output/preview/` e dos targets Hosting.
 Não possui publicação real ou autenticação de produção. Não hospedar esse servidor como está.
 Consulte `mcp_simulator/README.md` para execução e limitações.
+
+O briefing multimodal usa `output/mcp-simulator/briefings/` para materiais potencialmente
+privados e pacotes. Essa pasta nunca deve ser copiada para previews/Hosting. A UI local aceita
+uploads e revisão sem autenticação; mantenha vinculada apenas ao loopback. Não há serviços
+externos de IA nem publicação no fluxo de entrada.

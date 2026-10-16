@@ -2,6 +2,12 @@
 
 ## Laboratório MCP — 16/10/2026
 
+Entrada multimodal: `/briefing` recebe mensagens, imagens coladas, arquivos e gravação/anexo
+de áudio. Extrai texto localmente, preserva originais, permite correções e gera documento
+inicial versionado (JSON/Markdown/ZIP) para MCP. O pacote contém fontes, lacunas e divergências;
+não confirma automaticamente fatos da marca. Ferramentas `sowads_get_initial_briefing` e
+`sowads_read_briefing_source` e verificação de recebimento em sessão stdio real.
+
 Protótipo local em `mcp_simulator/README.md`: MCP stdio e Workstream compartilham SQLite.
 Dois clientes fictícios, plano com quantidades/datas, skills, tarefas com dependências,
 entregas versionadas, aprovação e pedidos de ajuste. Executor de fixture, sem geração

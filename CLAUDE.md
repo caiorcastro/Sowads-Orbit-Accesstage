@@ -346,6 +346,14 @@ Ressalvas: match por nome pode ter falso positivo/negativo (confiança <0.5 vai 
 
 ### Laboratório MCP — 16/10/2026
 
+Primeira etapa implementada: `/briefing` (também `/`) recebe texto, anexos, imagens coladas
+e áudio gravado/anexado. Extração local (pypdf, Office XML, Apple Vision OCR e faster-whisper
+com modelo em cache). Correção manual e retry disponíveis. `intake.py` gera versões imutáveis
+JSON/Markdown/ZIP com os originais e indicação de lacunas/fontes. Leitura MCP por
+`sowads_get_initial_briefing` / `sowads_read_briefing_source`; recibo local não significa análise
+semântica por agente. Dados em `output/mcp-simulator/briefings/`, gitignored. O Workstream
+anterior passou para `/workstream`; nenhuma publicação foi habilitada.
+
 `mcp_simulator/` contém um protótipo independente com servidor MCP stdio, estado SQLite e
 interface local em `http://127.0.0.1:8765`. Executar conforme `mcp_simulator/README.md`.
 Cliente fixado por processo MCP; contexto e tarefas separados. Aprovação ocorre na interface.
