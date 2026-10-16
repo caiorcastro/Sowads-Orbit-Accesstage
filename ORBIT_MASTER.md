@@ -1,4 +1,11 @@
 # Sowads Orbit — Accesstage · Documento Mestre
+
+## Laboratório MCP — 16/10/2026
+
+Protótipo local em `mcp_simulator/README.md`: MCP stdio e Workstream compartilham SQLite.
+Dois clientes fictícios, plano com quantidades/datas, skills, tarefas com dependências,
+entregas versionadas, aprovação e pedidos de ajuste. Executor de fixture, sem geração
+externa ou publicação. Não modifica o pipeline Accesstage. Nenhuma conexão global instalada.
 > Referência operacional completa. Atualizar ao final de cada sessão de trabalho.
 
 ---

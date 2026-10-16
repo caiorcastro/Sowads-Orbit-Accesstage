@@ -76,3 +76,9 @@ python3 tools/mirror_live_preview.py
 # Só então o deploy seguro poderá seguir
 python3 tools/safe_deploy.py accesstage
 ```
+# Laboratório local MCP — 16/10/2026
+
+O protótipo `mcp_simulator/` é exclusivamente local, vinculado a `127.0.0.1`, sem deploy.
+Seu banco está em `output/mcp-simulator/`, fora de `output/preview/` e dos targets Hosting.
+Não possui publicação real ou autenticação de produção. Não hospedar esse servidor como está.
+Consulte `mcp_simulator/README.md` para execução e limitações.

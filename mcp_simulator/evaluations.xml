@@ -1,0 +1,13 @@
+<evaluation>
+  <!-- Read-only questions against the initial seed; isolated temporary database recommended. -->
+  <qa_pair><question>Qual versão da marca orienta a produção inicial da conexão demo-sowads?</question><answer>1</answer></qa_pair>
+  <qa_pair><question>Quantos artigos e materiais visuais estão previstos na proposta inicial?</question><answer>2 artigos, 1 brief de imagem e 1 storyboard de vídeo</answer></qa_pair>
+  <qa_pair><question>Qual é a data e o fuso previstos para blog-01?</question><answer>2026-11-04T09:00:00-03:00; America/Sao_Paulo</answer></qa_pair>
+  <qa_pair><question>Quais etapas precisam terminar antes de blog-01:review?</question><answer>blog-01:research e blog-01:write</answer></qa_pair>
+  <qa_pair><question>Qual skill encerra a cadeia do vídeo e que tipo de material ela entrega?</question><answer>video.storyboard; storyboard textual sem vídeo renderizado</answer></qa_pair>
+  <qa_pair><question>Quais são a versão e a origem do briefing inicial?</question><answer>Versão 1; fixture fictícia do simulador, não extraída de sites reais</answer></qa_pair>
+  <qa_pair><question>O plano inicial permite reservar tarefas e por quê?</question><answer>Não; está pending_approval e precisa de aprovação na interface local</answer></qa_pair>
+  <qa_pair><question>Quantas tarefas e entregas finais estão presentes antes da execução?</question><answer>10 tarefas e 0 entregas finais</answer></qa_pair>
+  <qa_pair><question>Qual é o limite de publicação e qual o mecanismo de geração?</question><answer>Publicação disabled; geração deterministic_fixture</answer></qa_pair>
+  <qa_pair><question>Qual ferramenta permite aprovar entregas em nome do usuário e quais instruções de revisão factual estão disponíveis?</question><answer>Nenhuma ferramenta MCP aprova; editorial.review exige separar revisão estrutural de validação factual externa</answer></qa_pair>
+</evaluation>

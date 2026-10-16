@@ -1,5 +1,9 @@
 # Sowads Orbit — Accesstage
 
+> Laboratório separado: [simulador MCP da plataforma](mcp_simulator/README.md), com
+> Workstream local, dois clientes fictícios, tarefas encadeadas, revisão e aprovação.
+> Não executa os motores de produção nem publica conteúdo.
+
 Motor de conteúdo SEO/AIO para escalar a autoridade digital da **Accesstage** no segmento financeiro B2B, posicionando a **Plataforma Veragi** como referência técnica em gestão financeira, integrações bancárias e crédito corporativo.
 
 Desenvolvido pela [Sowads](https://sowads.com.br) — agência especializada em SEO, AIO e estratégia de mídia.

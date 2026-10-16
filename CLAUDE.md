@@ -344,6 +344,16 @@ Ressalvas: match por nome pode ter falso positivo/negativo (confiança <0.5 vai 
 
 ## Pendências do cliente
 
+### Laboratório MCP — 16/10/2026
+
+`mcp_simulator/` contém um protótipo independente com servidor MCP stdio, estado SQLite e
+interface local em `http://127.0.0.1:8765`. Executar conforme `mcp_simulator/README.md`.
+Cliente fixado por processo MCP; contexto e tarefas separados. Aprovação ocorre na interface.
+Produção determinística fictícia: artigos demonstrativos, brief de imagem e storyboard textual.
+Sem IA externa, arquivos de mídia gerados, CMS, publicação ou agendamento efetivo.
+Estado local em `output/mcp-simulator/` (gitignored). Nenhuma configuração MCP global foi alterada.
+Testes: `python -m unittest mcp_simulator.test_simulator -v`; incluem cliente MCP real.
+
 - Documentação técnica oficial dos produtos (PDF/links) — a receber
 - Restrições específicas de claims técnicos — a receber
 - Campanhas ativas + calendário promocional — a receber

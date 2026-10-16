@@ -16,3 +16,4 @@ client/credentials.env
 
 # Claude
 .claude/
+.venv-mcp/
