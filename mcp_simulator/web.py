@@ -43,6 +43,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.send(200, (ROOT / "briefing.html").read_text(), "text/html; charset=utf-8")
         if url.path == "/briefing.js":
             return self.send(200, (ROOT / "briefing.js").read_text(), "text/javascript; charset=utf-8")
+        if url.path == "/briefing.css":
+            return self.send(200, (ROOT / "briefing.css").read_text(), "text/css; charset=utf-8")
         if url.path == "/workstream":
             return self.send(200, (ROOT / "index.html").read_text(), "text/html; charset=utf-8")
         if url.path.startswith("/api/intake"):

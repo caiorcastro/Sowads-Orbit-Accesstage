@@ -1,5 +1,10 @@
 # Simulador MCP da plataforma de marketing
 
+Interface de briefing revisada em 19/10/2026 a partir da referência do produto: menu lateral
+com seleção de marca, navegação para o Workstream, compositor multimodal e painel de contexto.
+Menu recolhível no desktop e gaveta no celular. As etapas de entendimento e direção estão
+identificadas como próximas etapas; o backend de coleta e os pacotes MCP permanecem os mesmos.
+
 Protótipo local separado dos motores Accesstage. Implementa MCP stdio pelo SDK oficial
 Python e uma interface web que compartilha o mesmo estado SQLite. Dados inteiramente fictícios.
 

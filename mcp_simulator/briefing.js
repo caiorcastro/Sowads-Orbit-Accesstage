@@ -49,6 +49,9 @@ function render(forceFields=false) {
     $('#sources').scrollTop=$('#sources').scrollHeight;
   }
   $('#source-count').textContent=intake.sources.length;$('#pending-count').textContent=intake.sources.filter(x=>x.status==='processing').length;
+  $('#material-count').textContent=intake.sources.length;
+  $('#sources-empty').classList.toggle('hidden',intake.sources.length>0);
+  $('.brand-avatar').textContent=client()==='demo-aurora'?'A':'S';
   if(forceFields||!fieldsDirty){let draft=null;try{draft=JSON.parse(localStorage.getItem(fieldsDraftKey()));}catch{}for(const key of Object.keys(labels))$('#field-'+key).value=(draft||intake.fields)[key]||'';if(draft){fieldsDirty=true;$('#fields-status').textContent=' Rascunho recuperado; salve para incluir no documento.';}}
   const pkg=intake.packages.at(-1);$('#package-panel').classList.toggle('hidden',!pkg);
   if(pkg){
@@ -106,3 +109,10 @@ $('#message').value=localStorage.getItem(draftKey())||'';
 refresh(true).catch(error=>notify(error.message));
 setInterval(async()=>{if(pollBusy||activeRequests)return;pollBusy=true;try{await refresh();}catch{}finally{pollBusy=false;}},2500);
 window.addEventListener('beforeunload',event=>{if(recorder||pendingUploads||fieldsDirty||activeRequests){event.preventDefault();event.returnValue='';}});
+$('#brand-settings').onclick=()=>{const section=$('#brand-information');section.open=true;section.scrollIntoView({behavior:'smooth',block:'start'});document.body.classList.remove('menu-open');};
+function closeMobileMenu(){document.body.classList.remove('menu-open');$('#mobile-menu').setAttribute('aria-expanded','false');}
+$('#collapse-menu').onclick=()=>{if(innerWidth<=700)closeMobileMenu();else document.body.classList.toggle('menu-collapsed');};
+$('#mobile-menu').onclick=()=>{const open=document.body.classList.toggle('menu-open');$('#mobile-menu').setAttribute('aria-expanded',String(open));};
+document.addEventListener('click',event=>{if(innerWidth<=700&&document.body.classList.contains('menu-open')&&!event.target.closest('#sidebar')&&!event.target.closest('#mobile-menu')){document.body.classList.remove('menu-open');$('#mobile-menu').setAttribute('aria-expanded','false');}});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMobileMenu();});
+$('#sidebar').querySelectorAll('nav a').forEach(link=>link.addEventListener('click',()=>{if(innerWidth<=700)closeMobileMenu();}));

@@ -346,6 +346,11 @@ Ressalvas: match por nome pode ter falso positivo/negativo (confiança <0.5 vai 
 
 ### Laboratório MCP — 16/10/2026
 
+Interface revista em 19/10/2026: `briefing.html` usa `briefing.css`, com menu lateral,
+seleção de marca, navegação funcional para Workstream/seções e menu móvel. A coleta multimodal
+continua em `briefing.js`. Não há nova geração semântica ou publicação. QA desktop/mobile,
+envio de texto, geração/revisão do pacote e 12 testes de regressão verificados.
+
 Primeira etapa implementada: `/briefing` (também `/`) recebe texto, anexos, imagens coladas
 e áudio gravado/anexado. Extração local (pypdf, Office XML, Apple Vision OCR e faster-whisper
 com modelo em cache). Correção manual e retry disponíveis. `intake.py` gera versões imutáveis

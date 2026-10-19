@@ -2,6 +2,9 @@
 
 ## Laboratório MCP — 16/10/2026
 
+Em 19/10/2026, a tela de entrada foi aproximada da referência da plataforma, com navegação
+lateral, seleção de marca e painel de contexto, mantendo os contratos de coleta/MCP.
+
 Entrada multimodal: `/briefing` recebe mensagens, imagens coladas, arquivos e gravação/anexo
 de áudio. Extrai texto localmente, preserva originais, permite correções e gera documento
 inicial versionado (JSON/Markdown/ZIP) para MCP. O pacote contém fontes, lacunas e divergências;
