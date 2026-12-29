@@ -26,6 +26,8 @@ os.makedirs(OUT, exist_ok=True)
 
 # Estilo v2 — realismo, sem sci-fi, enquadramento e telas limpas. SEM pedir faixa (vem no pós-processo).
 STYLE_V2 = (
+    "For every visible figure including background subjects, maintain plausible anatomy: facial contours, aligned eyes and pupils, nose, lips, teeth, ears, hairline, neck and torso. Keep each limb clearly connected to its owner, with plausible elbows, wrists, fingers, thumbs, knees, feet and contact. No fused or duplicated features. Match article details, counts and colors. Show usable objects, incidental asymmetry and workmanship appropriate to the maker. Keep optical focus consistent across each plane, never selectively blur lettering. "
+    "In scenes with people: Give each visible person a specific focus: the speaker during a pause, a visible result, or the contact point for precision. Vary posture naturally. Pause fine handwork to listen. No lens gaze or vacant stares. Face screens and pages toward their users, with realistic scale, grip and support. "
     "Photorealistic candid editorial photography, premium DSLR quality, natural realistic people "
     "(believable faces and correct hands), Brazilian corporate finance context. "
     "STRICT NEGATIVES: absolutely NO holograms, NO floating UI, NO glowing 3D projections, NO transparent "

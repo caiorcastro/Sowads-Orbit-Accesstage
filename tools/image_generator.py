@@ -27,6 +27,8 @@ load_dotenv(os.path.join(BASE_DIR, ".env"))
 # Estilo editorial natural — pessoas em ambiente real, sem fundo artificial
 # O brand aparece como detalhe sutil (faixa lateral, reflexo em tela), não como fundo dominante
 STYLE_SUFFIX = (
+    "For every visible figure including background subjects, maintain plausible anatomy: facial contours, aligned eyes and pupils, nose, lips, teeth, ears, hairline, neck and torso. Keep each limb clearly connected to its owner, with plausible elbows, wrists, fingers, thumbs, knees, feet and contact. No fused or duplicated features. Match article details, counts and colors. Show usable objects, incidental asymmetry and workmanship appropriate to the maker. Keep optical focus consistent across each plane, never selectively blur lettering. "
+    "In scenes with people: Give each visible person a specific focus: the speaker during a pause, a visible result, or the contact point for precision. Vary posture naturally. Pause fine handwork to listen. No lens gaze or vacant stares. Face screens and pages toward their users, with realistic scale, grip and support. "
     "Photorealistic candid editorial photography, premium DSLR quality, warm natural tones. "
     "MANDATORY SETTING: modern open-plan corporate office in São Paulo, Brazil — São Paulo city skyline ALWAYS clearly visible through large floor-to-ceiling windows (distinctive São Paulo buildings required). "
     "Glass partitions, tropical plants, light-wood furniture, realistic corporate environment. Colleagues naturally at their desks in the background, blurred by shallow depth of field. The office feels lived-in and real. "

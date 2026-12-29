@@ -371,3 +371,19 @@ Testes: `python -m unittest mcp_simulator.test_simulator -v`; incluem cliente MC
 - Restrições específicas de claims técnicos — a receber
 - Campanhas ativas + calendário promocional — a receber
 - Credenciais reais em `client/credentials.env` — a preencher
+
+## Pessoas e objetos em cena
+
+Em cenas de uso, dê a cada pessoa um alvo visível. Varie entre escutar o interlocutor com as mãos em pausa, conferir o resultado e acompanhar um gesto preciso. Oriente papéis e telas para quem os usa. Confira pegada, escala e contato. Evite olhar para a câmera ou para o vazio. Em uma reunião financeira, o analista pode escutar o colega ou acompanhar o gráfico na parede. Tela visível pelo ombro fica de frente para o usuário. Em vista frontal do usuário, mostre a traseira do aparelho.
+
+Na revisão, confira o corte pequeno e compare as capas vizinhas. Se a pose de cabeça baixa e mãos em foco se repetir, mude o instante ou o ângulo quando a tarefa permitir. Preserve a concentração em gestos de precisão. Evite olhar para a lente ou para o vazio, dedos apontando sem motivo e objetos invertidos, flutuando ou sem apoio.
+
+## Revisão das novas capas
+
+Depois da geração, encaminhe ao agente local `revisor_visual` o artigo, a referência da marca, o arquivo final, as capas vizinhas e os recortes de celular e desktop. Confira separadamente fidelidade aos exemplos, funcionamento físico, naturalidade, coerência visual e acabamento de quem executou a tarefa. Cada critério vale até 2 pontos. Registre evidências por imagem e versão. Uma contradição material ou soma abaixo de 9,0 exige nova geração e nova inspeção. O agente não concede aprovação do cliente.
+
+Confira a orientação do relatório pelo lado do analista. Não invente valores financeiros. Preserve os dados protegidos fora do quadro.
+
+### Conferência anatômica obrigatória
+
+Em toda geração ou edição com pessoas, solicite ao agente local `revisor_visual` uma inspeção ampliada antes da nota. Registre por pessoa o rosto, olhos, nariz, boca, cabelo, tronco, braços, mãos, pernas e pés, inclusive em personagens secundários. Verifique reflexos, oclusões, bordas e autoria de cada membro. Em silhuetas respeite o estilo. Uma dúvida impede a aprovação. Repita a inspeção após qualquer alteração. Para avaliar o registro, use `python3 .codex/revisao_anatomica.py parecer.json` na raiz do projeto. A validação do registro não examina a imagem.

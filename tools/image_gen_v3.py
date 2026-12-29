@@ -52,25 +52,15 @@ FRAMING = (
     "NO white borders, NO letterboxing, NO empty band at top or bottom."
 )
 GAZE = (
-    "GAZE & EXPRESSION (critical): the main person is ALERT and ENGAGED — eyes OPEN and clearly FOCUSED on the "
-    "laptop/monitor screen, or on a colleague, or confidently toward camera. Natural confident expression or a "
-    "subtle genuine smile. ABSOLUTELY NOT: eyes downcast, eyes half-closed, looking at nothing, staring into "
-    "space, daydreaming, blank or tired look, head drooping down."
+    "For every visible figure including background subjects, maintain plausible anatomy: facial contours, aligned eyes and pupils, nose, lips, teeth, ears, hairline, neck and torso. Keep each limb clearly connected to its owner, with plausible elbows, wrists, fingers, thumbs, knees, feet and contact. No fused or duplicated features. Match article details, counts and colors. Show usable objects, incidental asymmetry and workmanship appropriate to the maker. Keep optical focus consistent across each plane, never selectively blur lettering. "
+    "GAZE & EXPRESSION: Give each visible person a specific focus: the speaker during a pause, a visible result, or the contact point for precision. Vary posture naturally. Pause fine handwork to listen. No lens gaze or vacant stares. Face screens and pages toward their users, with realistic scale, grip and support."
 )
 SCREENS = (
-    "SCREEN SAFETY — ABSOLUTE RULE (this has failed repeatedly): DO NOT show any laptop or desktop monitor with its "
-    "SCREEN/display facing the camera. The model keeps painting the display onto the BACK of the device — strictly "
-    "forbidden. Use ONLY one of these safe setups: "
-    "(a) NO device screen at all — build the scene on people plus a PRINTED document or report they read, a real "
-    "conversation, natural gestures, or a window with the São Paulo skyline; "
-    "(b) a WALL-MOUNTED presentation SCREEN or TV fixed on the wall showing a simple clean diagram, with people "
-    "looking at it (a wall screen faces the room naturally — always safe); "
-    "(c) STRICT OVER-THE-SHOULDER: the camera is directly BEHIND the seated person; the laptop screen faces away "
-    "from the camera in the SAME direction the person looks, and we glimpse it over their shoulder. "
-    "Any laptop/monitor otherwise present must be CLOSED or seen from the SIDE/BACK — never its face toward the "
-    "camera with a person behind it. Screens are DARK, realistic, unreadable; NO English, NO gibberish, NO big text; "
-    "any label tiny and Portuguese, only on a wall screen. GAZE: the person looks AT the document / the wall screen "
-    "/ the colleague / or thoughtfully toward the window — engaged, NEVER blankly at empty space."
+    "Keep the display on the user side only, never on the back of a device. Use a printed report, a "
+    "wall display facing the room, or an over-the-shoulder view from behind the user. In that view, "
+    "the user and camera see the same side of the screen. From across the desk show the back or side "
+    "of a device, or keep it closed. Screens are DARK, realistic, unreadable. NO English, NO gibberish, "
+    "NO big text. Any label tiny and Portuguese, only on a wall screen."
 )
 BACKGROUND = (
     "BACKGROUND: at most 1-2 people far behind, heavily blurred (strong shallow depth of field), NOT interacting "
@@ -93,8 +83,8 @@ GLOBAL_RULES = (
 )
 # SÓ composições sem risco de "tela na traseira": documento, conversa, janela, tela de parede, over-the-shoulder
 COMPOSITIONS = ("dupla revisando um relatório impresso; três pessoas discutindo em torno de documentos; presenter "
-    "apontando para uma TELA DE PAREDE/TV com um diagrama simples enquanto colegas assistem; pessoa em pé na janela "
-    "com skyline de São Paulo (pensativa); conversa um-a-um natural; pequena equipe em pé conversando; close das mãos "
+    "apontando para uma TELA DE PAREDE/TV com um diagrama simples enquanto colegas assistem; pessoa em pé junto à janela "
+    "escutando um colega visível com o relatório apoiado na bancada; conversa um-a-um natural; pequena equipe em pé conversando; close das mãos "
     "revisando um documento com a pessoa parcialmente visível; over-the-shoulder (câmera ATRÁS) de alguém no laptop; "
     "dois colegas se cumprimentando; pessoa caminhando pelo corredor com uma pasta; reunião de mesa com papéis")
 
@@ -125,6 +115,9 @@ Gere EXATAMENTE 12 briefings de cena fotográfica (em INGLÊS, 1-2 frases cada),
 específico deste artigo — a atividade da pessoa e o que aparece na tela/documentos deve refletir o assunto.
 As 12 devem ser COMPOSIÇÕES DIFERENTES entre si; varie usando estes tipos: {COMPOSITIONS}.
 REGRAS OBRIGATÓRIAS em CADA cena:
+- Varie o instante e a postura nas 12 opções. Defina para onde cada pessoa olha conforme a ação.
+  Alterne escuta de um colega visível, conferência do resultado e atenção ao gesto preciso.
+  Evite olhar para a lente ou para o vazio. Oriente relatórios e telas para quem os usa.
 - Câmera ao NÍVEL DOS OLHOS, PLANO MÉDIO (pessoa grande, do peito pra cima, ombros visíveis), sujeito centrado.
 - NUNCA descreva texto legível, títulos ou palavras em telas/documentos (proibido 'titled', 'labeled', nomes em
   tela). Descreva a tela só como 'clean simple dashboard/chart' — sem texto.
@@ -219,7 +212,7 @@ def main():
              "whose screen correctly faces her (so the camera behind her also reads it) — the laptop screen shows a "
              "real DARK access-control dashboard with a small padlock icon and a tiny Portuguese label 'Acessos e "
              "Dados' in small UI font; an ID badge on the desk; natural daytime light; a colleague softly blurred "
-             "through glass. The screen faces AWAY from the camera in the same direction the woman looks (correct)."),
+             "through glass. The screen faces the user and is visible over her shoulder."),
             ("selic", "Natural 3/4 side angle of a Brazilian man finance professional seated at his desk looking at "
              "his desktop MONITOR (correctly facing him); we see his face in 3/4 and the monitor at an angle showing "
              "a real DARK dashboard with a line chart rising steeply and a tiny Portuguese label 'Selic' in small UI "
